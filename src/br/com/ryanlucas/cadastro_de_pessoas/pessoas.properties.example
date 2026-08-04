@@ -1,0 +1,3 @@
+banco.url=jdbc:mysql://localhost:3306/cadastro_de_pessoas
+banco.usuario=SEU_USUARIO
+banco.senha=SUA_SENHA
